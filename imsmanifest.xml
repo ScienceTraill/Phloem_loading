@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6QrGmCtnUAv_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">phloem loading2</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="phloem_loading2_ORG">
+    <organization identifier="phloem_loading2_ORG">
+      <title>phloem loading2</title>
+      <item identifier="phloem_loading_SCO" isvisible="true" identifierref="__6QrGmCtnUAv_course_id_RES">
+        <title>phloem loading2</title>
+        <adlcp:masteryscore>80</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6QrGmCtnUAv_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5ZgHfrLufHM_80_P_383_332_421_278_DX2732_DY2732_CX421_CY279.jpg" />
+      <file href="story_content/video_5bNMyRqZ3HC_22_48_720x406.mp4" />
+      <file href="mobile/poster_66eTOXeiaRu_video_5bNMyRqZ3HC_22_48_720x406.jpg" />
+      <file href="mobile/6OUeg2R4HYc_80_DX1204_DY1204_CX947_CY755.png" />
+      <file href="mobile/5uakwBSYNEp_80_P_396_312_709_541_DX2426_DY2426_CX709_CY541.jpg" />
+      <file href="mobile/6AMKOw1WdV9_80_P_399_123_1026_795_DX1638_DY1638_CX787_CY610.jpg" />
+      <file href="mobile/5okklvjOvD2_80_DX1000_DY1000_CX500_CY250.jpg" />
+      <file href="meta.xml" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5cjW2HkaHUC.js" />
+      <file href="html5/data/js/5dCtLv4r8aA.js" />
+      <file href="html5/data/js/5fIRM4xq7BH.js" />
+      <file href="html5/data/js/5fTQgdHZrPJ.js" />
+      <file href="html5/data/js/5hlHCBYROvt.js" />
+      <file href="html5/data/js/5sEiZ8pSbBV.js" />
+      <file href="html5/data/js/5xbqhWYQuJ4.js" />
+      <file href="html5/data/js/5ZlvYX15d6Z.js" />
+      <file href="html5/data/js/69JsdqPFAqs.js" />
+      <file href="html5/data/js/6A9adwKH8aJ.js" />
+      <file href="html5/data/js/6BUPAqGwK1j.js" />
+      <file href="html5/data/js/6gdbHjnrEj3.js" />
+      <file href="html5/data/js/6GM8d1uNItu.js" />
+      <file href="html5/data/js/6JWf0rFLD4C.js" />
+      <file href="html5/data/js/6k34jwoEPj0.js" />
+      <file href="html5/data/js/6kbEhl7IBiD.js" />
+      <file href="html5/data/js/6MNZJr1iGXu.js" />
+      <file href="html5/data/js/6n2JyE8AqIX.js" />
+      <file href="html5/data/js/6o0kl3DLFJ5.js" />
+      <file href="html5/data/js/6PjoBhtgxQN.js" />
+      <file href="html5/data/js/6TR93bh32XJ.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/LICENSE.txt" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
